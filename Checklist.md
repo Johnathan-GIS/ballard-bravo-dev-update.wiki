@@ -1,0 +1,5 @@
+- [/] content cards included
+- [/] search and nav bars
+- [/] links to websites
+- [x] functionality still limited
+- [/]  footer and header
